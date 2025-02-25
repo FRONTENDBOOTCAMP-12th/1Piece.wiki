@@ -1,24 +1,16 @@
 # [🏠 Home](https://github.com/FRONTENDBOOTCAMP-12th/1Piece/wiki)
 
-## 🏴‍☠️ Introduce
+## [🏴‍☠️ Introduce](https://github.com/FRONTENDBOOTCAMP-12th/1Piece/wiki/%ED%8C%80-%EC%86%8C%EA%B0%9C)
 
 ## 📌 Project
 - [🛠 Skill spec](https://naver.com)
-- [📑 Feature list](https://naver.com)
-- [📽 Demo](https://naver.com)
-- [📝 Prototype](https://naver.com)
 
 ## ⚡ Agile Process
-<details>
-<summary>🔥 Scrum</summary>
-- [210799 스크럼](https://naver.com)
-<summary>🔥 Schedule</summary>
-- [250313 중간점검](https://naver.com)
-
-</details>
+- [🛠 Scrum](https://github.com/FRONTENDBOOTCAMP-12th/1Piece/wiki/%ED%9A%8C%EA%B3%A0)
+- [📑 Schedule](https://github.com/FRONTENDBOOTCAMP-12th/1Piece/wiki/%EC%9D%BC%EC%A0%95)
 
 ## 📖 Ground Rule
-- [🛠 Team Rule](https://naver.com)
-- [📑 GitHun Rule](https://naver.com)
-- [📽 Commit Rule](https://naver.com)
+- [🛠 Team Rule](https://github.com/FRONTENDBOOTCAMP-12th/1Piece/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99)
+- [📑 GitHun Rule](https://github.com/FRONTENDBOOTCAMP-12th/1Piece/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%95%EC%B1%85)
+- [📽 Commit Rule](https://github.com/FRONTENDBOOTCAMP-12th/1Piece/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [📝  Coding Convention](https://naver.com)
