@@ -1,6 +1,6 @@
 # [🏠 Home](https://github.com/FRONTENDBOOTCAMP-12th/1Piece/wiki)
 
-## 📌 Introduce
+## 🏴‍☠️ Introduce
 
 ## 📌 Project
 - [🛠 Skill spec](https://naver.com)
