@@ -11,6 +11,6 @@
 
 ## 📖 Ground Rule
 - [🛠 Team Rule](https://github.com/FRONTENDBOOTCAMP-12th/1Piece/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99)
-- [📑 GitHun Rule](https://github.com/FRONTENDBOOTCAMP-12th/1Piece/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%95%EC%B1%85)
+- [📑 GitHub Rule](https://github.com/FRONTENDBOOTCAMP-12th/1Piece/wiki/%EA%B9%83%ED%97%88%EB%B8%8C-%EA%B7%9C%EC%B9%99)
 - [📽 Commit Rule](https://github.com/FRONTENDBOOTCAMP-12th/1Piece/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [📝  Coding Convention](https://naver.com)
