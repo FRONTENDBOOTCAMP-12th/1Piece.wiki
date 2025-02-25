@@ -13,4 +13,4 @@
 - [🛠 Team Rule](https://github.com/FRONTENDBOOTCAMP-12th/1Piece/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99)
 - [📑 GitHub Rule](https://github.com/FRONTENDBOOTCAMP-12th/1Piece/wiki/%EA%B9%83%ED%97%88%EB%B8%8C-%EA%B7%9C%EC%B9%99)
 - [📽 Commit Rule](https://github.com/FRONTENDBOOTCAMP-12th/1Piece/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
-- [📝  Coding Convention](https://naver.com)
+- [📝  Coding Convention](https://github.com/FRONTENDBOOTCAMP-12th/1Piece/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
