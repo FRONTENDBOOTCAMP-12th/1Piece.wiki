@@ -6,7 +6,7 @@
 - [🛠 Skill spec](https://naver.com)
 
 ## ⚡ Agile Process
-- [🛠 Scrum](https://github.com/FRONTENDBOOTCAMP-12th/1Piece/wiki/%ED%9A%8C%EA%B3%A0)
+- [🛠 Scrum](https://github.com/FRONTENDBOOTCAMP-12th/1Piece/wiki/%F0%9F%9B%A0-%ED%9A%8C%EA%B3%A0)
 - [📑 Schedule](https://github.com/FRONTENDBOOTCAMP-12th/1Piece/wiki/%EC%9D%BC%EC%A0%95)
 
 ## 📖 Ground Rule
