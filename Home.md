@@ -6,6 +6,13 @@ Welcome to the 1Piece wiki!
 |:---:|:---:|:---:|:---:|:---:|
 |  PM   |   PA   |   PE   |   PL  |  PMO  |
 
+## 프로젝트 일정  
+| 일정 | 날짜 |  
+|-------|-------|  
+| 프로젝트 기간 | 2. 24(월) - 3. 24(월) |   
+| 프로젝트 기획 발표 | 3. 4(화) |  
+| 프로젝트 중간 점검 | 3. 13(목) | 
+| 프로젝트 발표 | 3. 25(화) |  
 
 ## 마일스톤
 | 스프린트 | 기간    |      회고          |  
@@ -15,13 +22,14 @@ Welcome to the 1Piece wiki!
 |  3주차  |  25.03.11 ~ 25.03.17 |
 |  4주차  |  25.03.18 ~ 25.03.24 |  
 
-## 프로젝트 일정  
-| 일정 | 날짜 |  
-|-------|-------|  
-| 프로젝트 기간 | 2. 24(월) - 3. 24(월) |   
-| 프로젝트 기획 발표 | 3. 4(화) |  
-| 프로젝트 중간 점검 | 3. 13(목) | 
-| 프로젝트 발표 | 3. 25(화) |  
+
+## 데일리 스크럼
+
+### 2월
+
+|일|월|화|수|목|금|토|  
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|  
+||[24](https://github.com/FRONTENDBOOTCAMP-12th/1Piece/wiki/1%EF%B8%8F%E2%83%A3-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-(25.-02.-24.-%EC%9B%94%EC%9A%94%EC%9D%BC))|[25](https://github.com/FRONTENDBOOTCAMP-12th/1Piece/wiki/1%EF%B8%8F%E2%83%A3-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-(25.-02.-25.-%ED%99%94%EC%9A%94%EC%9D%BC))|[26](https://github.com/FRONTENDBOOTCAMP-12th/1Piece/wiki/1%EF%B8%8F%E2%83%A3-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-(25.-02.-26.-%EC%88%98%EC%9A%94%EC%9D%BC))|[27](https://github.com/FRONTENDBOOTCAMP-12th/1Piece/wiki/1%EF%B8%8F%E2%83%A3-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-(25.-02.-27.-%EB%AA%A9%EC%9A%94%EC%9D%BC))|28| 1|
 
 
 
