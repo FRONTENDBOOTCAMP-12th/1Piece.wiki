@@ -24,12 +24,7 @@ Welcome to the 1Piece wiki!
 
 
 ## 데일리 스크럼
-
-### 2월
-
-|일|월|화|수|목|금|토|  
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|  
-||[24](https://github.com/FRONTENDBOOTCAMP-12th/1Piece/wiki/1%EF%B8%8F%E2%83%A3-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-(25.-02.-24.-%EC%9B%94%EC%9A%94%EC%9D%BC))|[25](https://github.com/FRONTENDBOOTCAMP-12th/1Piece/wiki/1%EF%B8%8F%E2%83%A3-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-(25.-02.-25.-%ED%99%94%EC%9A%94%EC%9D%BC))|[26](https://github.com/FRONTENDBOOTCAMP-12th/1Piece/wiki/1%EF%B8%8F%E2%83%A3-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-(25.-02.-26.-%EC%88%98%EC%9A%94%EC%9D%BC))|[27](https://github.com/FRONTENDBOOTCAMP-12th/1Piece/wiki/1%EF%B8%8F%E2%83%A3-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-(25.-02.-27.-%EB%AA%A9%EC%9A%94%EC%9D%BC))|28| 1|
+[회고](https://github.com/FRONTENDBOOTCAMP-12th/1Piece/wiki/%F0%9F%9B%A0-%ED%9A%8C%EA%B3%A0)
 
 
 
