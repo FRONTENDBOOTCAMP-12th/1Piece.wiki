@@ -18,7 +18,7 @@ Welcome to the 1Piece wiki!
 | 스프린트 | 기간    |      회고          |  
 |:----------:|:-------:|:------------------:|  
 |  1주차  |  25.02.24 ~ 25.03.03 |    [스프린트 회고](https://github.com/FRONTENDBOOTCAMP-12th/1Piece/wiki/1%EF%B8%8F%E2%83%A3-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0-(25.-02.-27.-%EB%AA%A9%EC%9A%94%EC%9D%BC))    |  
-|  2주차  |  25.03.04 ~ 25.03.10 |  [스프린트 회고](https://github.com/FRONTENDBOOTCAMP-12th/1Piece/wiki/1%EF%B8%8F%E2%83%A3-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0-(25.-0%EF%BC%93.-%EF%BC%91%EF%BC%90.-%ED%99%94%EC%9A%94%EC%9D%BC))    | 
+|  2주차  |  25.03.04 ~ 25.03.10 |  [스프린트 회고](https://github.com/FRONTENDBOOTCAMP-12th/1Piece/wiki/2%EF%B8%8F%E2%83%A3-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0-(25.-03.-10.-%ED%99%94%EC%9A%94%EC%9D%BC))    | 
 |  3주차  |  25.03.11 ~ 25.03.17 | [스프린트 회고](https://github.com/FRONTENDBOOTCAMP-12th/1Piece/wiki/3%EF%B8%8F%E2%83%A3-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0-(25.-03.-17.-%EC%9B%94%EC%9A%94%EC%9D%BC))    | 
 |  4주차  |  25.03.18 ~ 25.03.24 | [스프린트 회고](https://github.com/FRONTENDBOOTCAMP-12th/1Piece/wiki/4%EF%B8%8F%E2%83%A3-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0-(25.-03.-24.-%EC%9B%94%EC%9A%94%EC%9D%BC))
 
